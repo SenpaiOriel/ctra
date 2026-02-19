@@ -1,0 +1,17 @@
+{
+  "name": "ctracs-website",
+  "version": "1.0.0",
+  "description": "CTRACS 051709 - Vue CDN, SASS, Grunt frontend",
+  "scripts": {
+    "build": "grunt",
+    "dev": "grunt dev",
+    "sass": "sass src/scss/main.scss dist/css/main.css --no-source-map"
+  },
+  "devDependencies": {
+    "grunt": "^1.6.1",
+    "grunt-contrib-copy": "^1.0.0",
+    "grunt-contrib-sass": "^2.0.0",
+    "grunt-contrib-watch": "^1.1.0",
+    "sass": "^1.97.3"
+  }
+}
